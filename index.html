@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Indian Legal Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Indian Legal AI Assistant</h1>
+        <p>Describe any legal issue in plain English. Our AI will identify the relevant Indian laws for you.</p>
+        
+        <textarea id="userInput" placeholder="Example: I am being harassed at my office because of my color..."></textarea>
+        
+        <button onclick="findLaw()">Analyze Issue with AI</button>
+
+        <div id="resultBox" class="hidden">
+            <hr>
+            <h3>Legal Information Analysis</h3>
+            <div id="output"></div>
+            
+            <p class="disclaimer">
+                <strong>Disclaimer:</strong> This tool uses AI to provide information about the Indian Constitution and IPC/BNS. It is NOT a substitute for a lawyer.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
